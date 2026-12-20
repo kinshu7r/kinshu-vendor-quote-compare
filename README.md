@@ -22,3 +22,33 @@ Provide a `currency` label, a `required` object mapping deliverable IDs to quant
 Upload the individual skill ZIP in Claude under Customize → Skills. Enable the skill and ask it to perform the workflow described in SKILL.md. Running the bundled script requires a Claude environment with code execution.
 
 Original implementation for Kinshu.ai. Runtime uses the Python standard library. The data and files stay local when the command is run locally.
+
+## Example result
+
+Run `python3 scripts/run.py example.json` from the repository root. The included sample produces this output.
+
+```json
+{
+  "currency": "USD",
+  "quotes": [
+    {
+      "vendor": "Studio A",
+      "total_minor": 22900,
+      "missing": {}
+    },
+    {
+      "vendor": "Studio B",
+      "total_minor": 10000,
+      "missing": {
+        "reel": 1,
+        "thumbnail": 2
+      }
+    }
+  ],
+  "ranked_complete": [
+    "Studio A"
+  ]
+}
+```
+
+[Report a problem or propose a change](CONTRIBUTING.md)
